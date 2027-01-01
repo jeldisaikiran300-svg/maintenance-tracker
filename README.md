@@ -54,11 +54,19 @@ Open http://localhost:5173.
 Run `npm test` in `server`. API tests use the `maintenance_test` database on the `MONGO_URI` server and clear its records.
 
 ## Screenshots
-<!-- Add images to a screenshots folder, then keep these lines -->
-![Login](screenshots/login.png)
-![Dashboard](screenshots/dashboard.png)
-![Flats](screenshots/flats.png)
-![Dues](screenshots/dues.png)
+## Screenshots
+
+### Login
+![Login](./screenshots/Login.png)
+
+### Dashboard
+![Dashboard](./screenshots/Dashboard.png)
+
+### Flats
+![Flats](./screenshots/Flats.png)
+
+### Dues
+![Dues](./screenshots/Dues.png)
 
 ## Known limitations
 - Single admin account, with no resident login
