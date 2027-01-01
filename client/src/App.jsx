@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import Login from './pages/Login.jsx';
 import Flats from './pages/Flats.jsx';
+import Dues from './pages/Dues.jsx';
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token'));
+  const [page, setPage] = useState('flats');
 
   function handleLogin(newToken) {
     localStorage.setItem('token', newToken);
@@ -20,8 +22,12 @@ export default function App() {
   return (
     <main className="card">
       <h1>Maintenance Tracker</h1>
-      <button onClick={logout}>Log out</button>
-      <Flats />
+      <nav>
+        <button onClick={() => setPage('flats')}>Flats</button>{' '}
+        <button onClick={() => setPage('dues')}>Dues</button>{' '}
+        <button onClick={logout}>Log out</button>
+      </nav>
+      {page === 'flats' ? <Flats /> : <Dues />}
     </main>
   );
 }
