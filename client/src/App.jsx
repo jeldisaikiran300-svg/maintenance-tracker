@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Login from './pages/Login.jsx';
+import Flats from './pages/Flats.jsx';
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token'));
@@ -18,8 +19,9 @@ export default function App() {
 
   return (
     <main className="card">
-      <h1>You are logged in</h1>
+      <h1>Maintenance Tracker</h1>
       <button onClick={logout}>Log out</button>
+      <Flats />
     </main>
   );
 }
