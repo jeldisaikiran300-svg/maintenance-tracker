@@ -166,20 +166,16 @@ npm run build
 ## Screenshots
 
 ### Login
-
-![Maintenance Tracker login screen](./screen_shorts/Login.png)
+![Maintenance Tracker Login Screen](./screenshots/Login.png)
 
 ### Dashboard
-
-![Maintenance Tracker dashboard](./screen_shorts/Dashboard.png)
+![Maintenance Tracker Dashboard](./screenshots/Dashboard.png)
 
 ### Flats
-
-![Maintenance Tracker flats screen](./screen_shorts/Flats.png)
+![Maintenance Tracker Flats Screen](./screenshots/Flats.png)
 
 ### Dues
-
-![Maintenance Tracker dues screen](./screen_shorts/Dues.png)
+![Maintenance Tracker Dues Screen](./screenshots/Dues.png)
 
 ## Code0 AI development experience
 
